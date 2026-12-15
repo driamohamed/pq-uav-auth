@@ -1,0 +1,6 @@
+# Tested versions (Python 3.11 and 3.13, Linux x86-64).
+# liboqs-python builds the liboqs C library on first import if it is missing
+# (git, cmake and a C compiler are then required; see README).
+liboqs-python==0.17.0
+cryptography==46.0.3
+numpy==2.2.6

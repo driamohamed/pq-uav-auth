@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pq-uav-auth"
+version = "1.0.0"
+description = "Hybrid post-quantum authentication between a UAV and a ground station (ML-KEM-512 + ECDH, ML-DSA-44 / ECDSA / Ed25519) and chaotic encryption of multimedia streams"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = ["liboqs-python>=0.16", "cryptography>=42", "numpy>=1.24"]
+
+[project.optional-dependencies]
+media = ["opencv-python", "pyserial"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["pq_uav_auth"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
