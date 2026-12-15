@@ -1,0 +1,10 @@
+{
+  "keys": "keys/uav_keys.json",
+  "variant": "ed25519",
+  "transport": "serial",
+  "serial-device": "XBEE_SERIAL_PORT",
+  "baudrate": 115200,
+  "telemetry": 5,
+  "telemetry-mode": "aes-gcm",
+  "frames": 0
+}

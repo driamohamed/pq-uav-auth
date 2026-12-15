@@ -1,0 +1,14 @@
+{
+  "keys": "keys/uav_keys.json",
+  "variant": "ed25519",
+  "transport": "tcp",
+  "host": "GS_IP_ADDRESS",
+  "port": 5000,
+  "window": 5.0,
+  "telemetry": 5,
+  "telemetry-mode": "aes-gcm",
+  "frames": 30,
+  "frame-size": 300,
+  "video-source": "synthetic",
+  "renew-every": 1
+}

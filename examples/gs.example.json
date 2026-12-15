@@ -1,0 +1,10 @@
+{
+  "keys": "keys/gs_keys.json",
+  "variant": "ed25519",
+  "transport": "tcp",
+  "host": "0.0.0.0",
+  "port": 5000,
+  "window": 5.0,
+  "sessions": 1,
+  "save-dir": "received_frames"
+}
